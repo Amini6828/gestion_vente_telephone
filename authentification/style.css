@@ -1,0 +1,94 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #101820, #173b4d);
+    min-height: 100vh;
+}
+
+.login-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.login-card {
+    background: white;
+    width: 100%;
+    max-width: 430px;
+    padding: 35px;
+    border-radius: 15px;
+    box-shadow: 0 10px 35px rgba(0,0,0,0.3);
+}
+
+.login-card h2 {
+    color: #123b50;
+    font-weight: bold;
+}
+
+.login-card p {
+    color: #777;
+}
+
+.form-control {
+    height: 48px;
+    border-radius: 8px;
+}
+
+.form-control:focus {
+    border-color: #00a99d;
+    box-shadow: 0 0 0 0.2rem rgba(0,169,157,0.15);
+}
+
+.btn-login {
+    background: #00a99d;
+    color: white;
+    height: 48px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.btn-login:hover {
+    background: #087e77;
+    color: white;
+}
+
+.login-card a {
+    color: #00a99d;
+    text-decoration: none;
+}
+
+/* Toast personnalisé */
+.toast-panier {
+    background: #121212;
+    color: #fff;
+    border-radius: 10px;
+    border-left: 5px solid #00bfa5;
+    box-shadow: 0 6px 20px rgba(0,0,0,.25);
+}
+.toast-panier .toast-header {
+    background: transparent;
+    color: #00bfa5;
+    border-bottom: 1px solid rgba(255,255,255,.1);
+}
+.toast-panier img {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+    background: #fff;
+    border-radius: 6px;
+    padding: 3px;
+}
+
+/* Bouton ajouté */
+.btn-ajout.added {
+    background: #28a745 !important;
+    border-color: #28a745 !important;
+}
